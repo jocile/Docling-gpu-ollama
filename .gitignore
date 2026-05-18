@@ -1,0 +1,16 @@
+# Ambientes virtuais
+meu_ambiente/
+
+# Diretório de PDFs
+pdfs/
+
+# Arquivos gerados (opcional, caso queira ignorar os resultados também)
+*.md
+!README.md
+!AGENTS.md
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
